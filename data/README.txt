@@ -1,0 +1,1 @@
+Place short WAV files named sample1.wav etc. in this folder to test transcription.

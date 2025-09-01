@@ -1,0 +1,10 @@
+Core libraries
+numpy==1.26.4
+
+Speech Recognition
+SpeechRecognition==3.10.4
+PyAudio==0.2.14 # Use 0.2.13 on Windows if 0.2.14 fails
+
+Jupyter environment
+jupyterlab==4.2.0
+notebook
